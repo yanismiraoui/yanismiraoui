@@ -70,5 +70,5 @@
 ## Tech I use 🛠️
 
 <p align="center">
-  <a href="https://gitshine.com/widgets"><img src="https://gitshine.com/skills?i=python,pytorch,jupyter,r,c,js,html&labels=1" alt="Tech I use: Python, PyTorch, Jupyter, R, C, JavaScript, HTML" /></a>
+  <a href="https://gitshine.com/widgets"><img src="https://gitshine.com/skills?i=python,pytorch,hf,numpy,pandas,sklearn,jupyter,ts,js,react,nextjs,node,tailwind,html,postgres,docker,cloudflare,git,swift,r,c&labels=1&perline=7" alt="Tech I use: Python, PyTorch, Hugging Face, NumPy, pandas, scikit-learn, Jupyter, TypeScript, JavaScript, React, Next.js, Node.js, Tailwind CSS, HTML, PostgreSQL, Docker, Cloudflare, Git, Swift, R, C" /></a>
 </p>
