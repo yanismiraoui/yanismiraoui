@@ -14,7 +14,7 @@
 
 <a href="https://gitshine.com/widgets"><img src="https://gitshine.com/typing?style=plain&lines=Diffusion+language+models+at+Inception+%F0%9F%AA%90;MS+in+Statistics+at+Stanford+%2725;Building+free+tools:+GitShine,+PaperKit,+Unmark,+TensorLight" alt="Diffusion language models at Inception. MS in Statistics at Stanford '25. Building free tools: GitShine, PaperKit, Unmark, TensorLight." /></a>
 
-<img src="https://komarev.com/ghpvc/?username=yanismiraoui&style=flat-square" alt="Profile views" />
+<a href="https://gitshine.com/widgets"><img src="https://gitshine.com/views/yanismiraoui?style=badge" alt="Profile views" /></a>
 
 <br />
 
@@ -26,8 +26,6 @@
 - 🇺🇸 I graduated from a MS in Statistics at Stanford University in 2025. 🌉
 - ⚡ I am mostly interested in Problem Solving and Machine Learning.
 - 🎲 In my free time, I love playing and watching sports. ⚽️
-
-<a href="https://gitshine.com/widgets"><img src="https://gitshine.com/skills?i=python,pytorch,jupyter,r,c,js,html&labels=1" alt="Tech I use: Python, PyTorch, Jupyter, R, C, JavaScript, HTML" /></a>
 
 ### Research
 
@@ -73,4 +71,10 @@
   <a href="https://github.com/yanismiraoui?tab=repositories">
     <img src="./github-metrics.svg" alt="Yanis Miraoui's GitHub activity, repository statistics, and contributions calendar" />
   </a>
+</p>
+
+## Tech I use 🛠️
+
+<p align="center">
+  <a href="https://gitshine.com/widgets"><img src="https://gitshine.com/skills?i=python,pytorch,jupyter,r,c,js,html&labels=1" alt="Tech I use: Python, PyTorch, Jupyter, R, C, JavaScript, HTML" /></a>
 </p>
