@@ -14,8 +14,6 @@
 
 <a href="https://gitshine.com/widgets"><img src="https://gitshine.com/typing?style=plain&lines=Diffusion+language+models+at+Inception+%F0%9F%AA%90;MS+in+Statistics+at+Stanford+%2725;Building+free+tools:+GitShine,+PaperKit,+Unmark,+TensorLight" alt="Diffusion language models at Inception. MS in Statistics at Stanford '25. Building free tools: GitShine, PaperKit, Unmark, TensorLight." /></a>
 
-<a href="https://gitshine.com/widgets"><img src="https://gitshine.com/views/yanismiraoui?style=badge" alt="Profile views" /></a>
-
 <br />
 
 <img align="right" alt="GIF" height="270px" src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" />
