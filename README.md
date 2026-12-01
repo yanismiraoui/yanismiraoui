@@ -12,6 +12,8 @@
  </a>
  </h1>
 
+<a href="https://gitshine.com/widgets"><img src="https://gitshine.com/typing?style=plain&lines=Diffusion+language+models+at+Inception+%F0%9F%AA%90;MS+in+Statistics+at+Stanford+%2725;Building+free+tools:+GitShine,+PaperKit,+Unmark,+TensorLight" alt="Diffusion language models at Inception. MS in Statistics at Stanford '25. Building free tools: GitShine, PaperKit, Unmark, TensorLight." /></a>
+
 <img src="https://komarev.com/ghpvc/?username=yanismiraoui&style=flat-square" alt="Profile views" />
 
 <br />
@@ -24,6 +26,8 @@
 - 🇺🇸 I graduated from a MS in Statistics at Stanford University in 2025. 🌉
 - ⚡ I am mostly interested in Problem Solving and Machine Learning.
 - 🎲 In my free time, I love playing and watching sports. ⚽️
+
+<a href="https://gitshine.com/widgets"><img src="https://gitshine.com/skills?i=python,jupyter,r,c,js,html&labels=1" alt="Tech I use: Python, Jupyter, R, C, JavaScript, HTML" /></a>
 
 ### Research
 
@@ -56,6 +60,12 @@
 <p align="center">
   <a href="https://gitshine.com/stats/yanismiraoui">
     <img src="https://gitshine.com/card/yanismiraoui" alt="Yanis Miraoui's GitHub stats: contribution graph, streaks, stars and top languages" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://gitshine.com/stats/yanismiraoui">
+    <img src="https://gitshine.com/card/yanismiraoui?layout=city" alt="Yanis Miraoui's last year of GitHub contributions as a 3D city" />
   </a>
 </p>
 
