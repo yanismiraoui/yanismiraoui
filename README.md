@@ -67,12 +67,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/yanismiraoui?tab=repositories">
-    <img src="./github-metrics.svg" alt="Yanis Miraoui's GitHub activity, repository statistics, and contributions calendar" />
-  </a>
-</p>
-
 ## Tech I use 🛠️
 
 <p align="center">
