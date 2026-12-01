@@ -27,7 +27,7 @@
 - ⚡ I am mostly interested in Problem Solving and Machine Learning.
 - 🎲 In my free time, I love playing and watching sports. ⚽️
 
-<a href="https://gitshine.com/widgets"><img src="https://gitshine.com/skills?i=python,jupyter,r,c,js,html&labels=1" alt="Tech I use: Python, Jupyter, R, C, JavaScript, HTML" /></a>
+<a href="https://gitshine.com/widgets"><img src="https://gitshine.com/skills?i=python,pytorch,jupyter,r,c,js,html&labels=1" alt="Tech I use: Python, PyTorch, Jupyter, R, C, JavaScript, HTML" /></a>
 
 ### Research
 
